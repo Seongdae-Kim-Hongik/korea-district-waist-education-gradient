@@ -1,0 +1,54 @@
+{
+ "main_set": "main",
+ "mock": false,
+ "panel": "panel.csv",
+ "models": "models.csv",
+ "area_map": "area_map_229.csv",
+ "graphs": {
+  "g593": "graph_593.graph"
+ },
+ "n_area": 229,
+ "year_start": 2019,
+ "n_time": 6,
+ "base_rows": "r_all",
+ "base_n_rows": 1374,
+ "main_id": "M01_main",
+ "hyp_vars": [
+  "z_university_graduate_share",
+  "z_general_recipient_rate",
+  "z_walking_rate",
+  "z_moderate_pa_rate",
+  "z_public_sport_fac_per100k",
+  "z_village_sport_fac_per100k",
+  "z_smoking_rate",
+  "z_high_risk_drinking",
+  "z_screening_uptake"
+ ],
+ "control_vars": [
+  "z_urban_population_share",
+  "z_physicians_per_1000",
+  "z_sex_ratio",
+  "z_fiscal_autonomy",
+  "z_pop80_share"
+ ],
+ "group_denominators": {
+  "A": 17,
+  "B_leave_one_out": 9,
+  "B_single": 9,
+  "structure": 5
+ },
+ "criteria": {
+  "credible_same_min": [
+   75,
+   100
+  ],
+  "same_direction_min": [
+   75,
+   100
+  ]
+ },
+ "extra_files": [
+  "not_run.csv",
+  "grade.py"
+ ]
+}

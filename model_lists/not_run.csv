@@ -1,0 +1,3 @@
+﻿model_id,group,reason,in_A
+K_icar_iid,structure,"kit icar has no area iid, so it differs from the fixed formula",0
+X_edu_observed2020,education_observed,kit has no BYM2 without time terms,0

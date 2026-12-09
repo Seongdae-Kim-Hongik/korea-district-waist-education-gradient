@@ -1,0 +1,9 @@
+{
+ "title": "Analysis code for district-level measured abdominal obesity in Korea, 2019-2024",
+ "upload_type": "software",
+ "description": "Code, model settings, the model list and the district adjacency graph for a district-level analysis of abdominal obesity measured at national health screening in 229 districts of the Republic of Korea, 2019-2024, using Bayesian negative binomial BYM2 models fitted with R-INLA. Source data, analysis panels and results are not included.",
+ "creators": [{"name": "Kim, Seongdae", "affiliation": "SNU College, Seoul National University, Seoul, Republic of Korea", "orcid": "0000-0002-1525-0091"}],
+ "license": "MIT",
+ "version": "1.0.0",
+ "keywords": ["abdominal obesity", "waist circumference", "health screening", "educational gradient", "small-area analysis", "Bayesian spatiotemporal model", "BYM2", "INLA", "Republic of Korea"]
+}
