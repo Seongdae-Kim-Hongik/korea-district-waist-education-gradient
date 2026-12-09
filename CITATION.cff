@@ -9,6 +9,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-1525-0091"
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.25000718
+repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-district-waist-education-gradient"
+date-released: 2026-12-09
 keywords:
   - abdominal obesity
   - waist circumference

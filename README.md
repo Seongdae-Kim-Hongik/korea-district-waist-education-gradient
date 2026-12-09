@@ -52,5 +52,8 @@ R 4.6 with INLA 25.10.19 (one thread per model, `num.threads = "1:1"`), Matrix, 
 ## Korean identifiers
 Korean text is kept only where it identifies data: values of the KOSIS source tables (sex, item and age-band labels, and national/total rows), province, city and district names used by the code rules in `code/region_rules.py` and in the checks of special districts, names of panel columns that come from the source tables (outcome and denominator counts by sex), covariate cell-status labels (observed, interpolated), and search patterns for the Korean text of the screening yearbooks (`code/06_yearbook_search.py`). Translating these would stop the code from matching the source data. Files with such identifiers: `code/00_audit_source.py`, `code/01_outcome_denominator_expected.py`, `code/02_covariate_check.py`, `code/03_panel_and_model_list.py`, `code/04_check_district_codes.py`, `code/05_check_N139_source.py`, `code/06_yearbook_search.py`, `code/region_rules.py`.
 
+## Archive
+This version is archived at Zenodo, https://doi.org/10.5281/zenodo.25000718. Source code: https://github.com/Seongdae-Kim-Hongik/korea-district-waist-education-gradient
+
 ## Licence
 MIT (code only). The source statistics are published by Statistics Korea and the other publishers under their own terms of use.
